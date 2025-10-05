@@ -104,6 +104,9 @@ transform = Transform3D(1.93396, -0.241928, -2.48772, 0.662063, 2.55211, 0.16876
 [node name="Cactus_Tall_6" parent="." instance=ExtResource("4_ej5ku")]
 transform = Transform3D(3.15975, 0.63175, 0.475994, -0.576589, 3.1814, -0.394898, -0.5415, 0.298819, 3.198, -3.24599, 4.81208, -17.3563)
 
+[node name="Cactus_Tall_6" parent="Cactus_Tall_6" instance=ExtResource("4_ej5ku")]
+transform = Transform3D(3.15975, 0.63175, 0.475994, -0.576589, 3.1814, -0.394898, -0.5415, 0.298819, 3.198, -7.50983, 5.1, -8.81115)
+
 [node name="Cactus_Small_3" parent="." instance=ExtResource("5_ka65c")]
 transform = Transform3D(1.96401, -0.124561, -2.16532, 0.142118, 2.92229, -0.0392004, 2.16425, -0.0788595, 1.96757, -15.4438, 8.12897, -17.4614)
 
